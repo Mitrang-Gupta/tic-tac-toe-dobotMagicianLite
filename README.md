@@ -6,6 +6,12 @@ A closed-loop human-robot Tic-Tac-Toe system combining real-time YOLO-based symb
 
 ---
 
+## Demo
+
+[demo_video.mp4](demo_video.mp4)
+
+---
+
 ## Architecture
 
 ```

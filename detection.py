@@ -5,7 +5,7 @@ import numpy as np
 import time
 
 # -------------------- Model Details --------------------
-API_KEY = "6JHdvqSN5impXhSfA4Jb"  # Your Roboflow API key
+API_KEY = "your_api_key"  # Your Roboflow API key
 MODEL_ID = "tic-tac-toe-fctyp-0e0ri/1"  # Your model ID
 
 # -------------------- Grid Configuration --------------------
